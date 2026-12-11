@@ -1,0 +1,17 @@
+# Venta en Périgueux (Francia): precio mediano 199.450 € y 1.878 € por m² (diciembre de 2026)
+
+Índice de precios de venta de vivienda en Périgueux (Francia) con 144 avisos únicos vigentes en diciembre de 2026. El precio mediano pedido es 199.450 € (US$ 215.901), con 144 avisos únicos. La mitad central de los avisos está entre 147.675 € y 299.900 €: el rango intercuartílico equivale al 76,3 % de la mediana. El precio mediano por metro cuadrado es 1.878 € (US$ 2.033), con 143 avisos que informan el área. Incluye mediana, cuartiles y precio por m² por tipo de inmueble, en moneda local y en dólares. Datos agregados descargables en CSV y JSON con licencia CC BY 4.0.
+
+## Lo que encontramos
+
+- Casas: mediana 258.475 €, 1.830 €/m² (n = 90).
+- El precio mediano pedido es 199.450 € (US$ 215.901), con 144 avisos únicos.
+- La mitad central de los avisos está entre 147.675 € y 299.900 €: el rango intercuartílico equivale al 76,3 % de la mediana.
+- El precio mediano por metro cuadrado es 1.878 € (US$ 2.033), con 143 avisos que informan el área.
+- Apartamentos: mediana 148.900 €, 1.929 €/m² (n = 52).
+
+**Muestra:** 144 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/indice-precios-venta-perigueux-francia](https://www.aptologia.com/estudios/indice-precios-venta-perigueux-francia)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
